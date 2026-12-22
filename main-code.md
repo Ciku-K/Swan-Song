@@ -3,24 +3,30 @@ noted
 <html>
 <head>
  <style>
- @font-face { 
-  font-family: "beatrice";
-  src: url( "augusthin-beatrice-demo-version.italic.woff2") format("woff2");
-  font-style: italic
-  }
+ @font-face {
+  font-family: beatrice;
+  src: url("https://raw.githubusercontent.com/Ciku-K/Swan-Song/11f59d550fffb77bde354aba4921ff96cb35d62e/augusthin-beatrice-demo-version.italic.woff2")
+       format("woff2");
+  font-style: italic;
+  font-weight: normal;
+  font-display: swap;
+}
   body {
-border: 2px solid black; 
 background-color: white;
-font-family: "beatrice" , times new roman;
-font-style: italic;
 background-repeat: no-repeat;
-background-position: right, left;    
+background-position: right, left;  
+font-family: beatrice;
 } 
 </style>
 </head>
 <body>
-<img src="https://i.pinimg.com/originals/ab/10/a4/ab10a41071906a7eea30804adbe9ac22.png;" >
-<h1>-Noted-</h1>
+<img src="Logo.png" 
+     width= 100px
+     height= 100px>
+<h1
+    style= "font-family: beatrice; font-style: italic;">
+    -Noted-
+ </h1>
 
 <h2> Harmony in Script:</h2>
 
