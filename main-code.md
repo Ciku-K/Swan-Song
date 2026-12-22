@@ -1,14 +1,24 @@
-# Swan-Song
+noted
 <!DOCTYPE html>
 <html>
 <head>
-</head>
-<body border: 2px solid black; 
+ <style>
+ @font-face { 
+  font-family: "beatrice";
+  src: url( "augusthin-beatrice-demo-version.italic.woff2") format("woff2");
+  font-style: italic
+  }
+  body {
+border: 2px solid black; 
 background-color: white;
+font-family: "beatrice" , times new roman;
+font-style: italic;
 background-repeat: no-repeat;
 background-position: right, left;    
 } 
-</body>
+</style>
+</head>
+<body>
 <img src="https://i.pinimg.com/originals/ab/10/a4/ab10a41071906a7eea30804adbe9ac22.png;" >
 <h1>-Noted-</h1>
 
@@ -20,7 +30,7 @@ src="https://i.pinimg.com/originals/c8/e5/57/c8e5579dba3332cfbb00ada4edfbcca4.jp
 <p> </p>
 
 <h3> Introduction</h3>
-<p  style= font-family: myFont, text-size:100%"> <q>Celebrating African-American Heritage at Swan Song Ballet Academy.<q> <br> Swan Song Ballet Academy stands as a beacon of cultural diversity and artistic expression, dedicated to fostering a deep appreciation for ballet within the African-American community. Rooted in the rich history of African-American dance and music, our academy provides a unique and empowering space for aspiring dancers to thrive. 
+<p  style= font-family: beatrice, text-size:100%"> <q>Celebrating African-American Heritage at Swan Song Ballet Academy.<q> <br> Swan Song Ballet Academy stands as a beacon of cultural diversity and artistic expression, dedicated to fostering a deep appreciation for ballet within the African-American community. Rooted in the rich history of African-American dance and music, our academy provides a unique and empowering space for aspiring dancers to thrive. 
 </p>
 <img src="https://i.pinimg.com/originals/9f/60/ee/9f60ee89622bb49bc704521512d506ba.jpg" alt="pointe pose" style="width:960px";>
 
