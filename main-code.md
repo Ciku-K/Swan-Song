@@ -2,46 +2,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style>
-body{
-border: 2px solid black; 
-width:1250px;
+</head>
+<body border: 2px solid black; 
 background-color: white;
 background-repeat: no-repeat;
-background-position: right, left;
-}
-
-h1{color:black;
-   text-align:center;
-   font-family: edwardian script ITC;
-   background-color:white;
-   border: 1px solid black;
-   height: 40px;
-   width:1246px;
-}
-h2{ text-align: center;
-    font-family: edwardian script ITC;
-    height: 30px;
-    }
-
-p{ font-size:130% ;
-   color: black;
-   font-family: edwardian script ITC;
-   background-repeat: no-repeat;
-   
-}   
-
-</style>
-</head>
-<body>
-
-<title>Page Title</title>
-</head>
-<body>
+background-position: right, left;    
+} 
+</body>
 <img src="https://i.pinimg.com/originals/ab/10/a4/ab10a41071906a7eea30804adbe9ac22.png;" >
-<h1>-Swan Song Academy-</h1>
+<h1>-Noted-</h1>
 
-<h2> Harmony in Motion:</h2>
+<h2> Harmony in Script:</h2>
 
 <img src="https://i.pinimg.com/originals/c8/e5/57/c8e5579dba3332cfbb00ada4edfbcca4.jpg" alt="blackbow" style="width:70px;height:50px",
 src="https://i.pinimg.com/originals/c8/e5/57/c8e5579dba3332cfbb00ada4edfbcca4.jpg" alt="blackbow" style="width:200px;height:300px" position:relative;"right:1000px";>
@@ -49,7 +20,7 @@ src="https://i.pinimg.com/originals/c8/e5/57/c8e5579dba3332cfbb00ada4edfbcca4.jp
 <p> </p>
 
 <h3> Introduction</h3>
-<p  style="font-family:times new roman, text-size:100%"> <q>Celebrating African-American Heritage at Swan Song Ballet Academy.<q> <br> Swan Song Ballet Academy stands as a beacon of cultural diversity and artistic expression, dedicated to fostering a deep appreciation for ballet within the African-American community. Rooted in the rich history of African-American dance and music, our academy provides a unique and empowering space for aspiring dancers to thrive. 
+<p  style= font-family: myFont, text-size:100%"> <q>Celebrating African-American Heritage at Swan Song Ballet Academy.<q> <br> Swan Song Ballet Academy stands as a beacon of cultural diversity and artistic expression, dedicated to fostering a deep appreciation for ballet within the African-American community. Rooted in the rich history of African-American dance and music, our academy provides a unique and empowering space for aspiring dancers to thrive. 
 </p>
 <img src="https://i.pinimg.com/originals/9f/60/ee/9f60ee89622bb49bc704521512d506ba.jpg" alt="pointe pose" style="width:960px";>
 
